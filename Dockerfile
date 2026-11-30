@@ -21,6 +21,8 @@ RUN npm run build
 
 FROM gcr.io/distroless/nodejs24-debian13:nonroot@sha256:675c532423b908f9e56f9d60a4e62309b63cd2a3175acb90a46b96f7ee68e121
 
+LABEL org.opencontainers.image.source="https://github.com/azuki774/azkey-card-generator"
+
 WORKDIR /app
 ENV NODE_ENV=production
 ENV PORT=3000
