@@ -19,7 +19,7 @@ COPY tsconfig.json ./
 COPY src ./src
 RUN npm run build
 
-FROM gcr.io/distroless/nodejs24-debian13:nonroot@sha256:675c532423b908f9e56f9d60a4e62309b63cd2a3175acb90a46b96f7ee68e121
+FROM gcr.io/distroless/nodejs24-debian13:nonroot@sha256:5fdb66b60fd1637afb585b529db7d4a3c58df77d6deecae93e6fb918844497fe
 
 LABEL org.opencontainers.image.source="https://github.com/azuki774/azkey-card-generator"
 
